@@ -148,3 +148,22 @@ This setup stands on the shoulders of brilliant work in the AI engineering commu
 ## Licence
 
 MIT © [James Can't Code](https://jamescantco.de). Feel free to use, modify, and distribute this in your own personal and commercial projects.
+
+<!-- JCC_STOREFRONT_BANNER:START -->
+## Complete Commercial Agent Stack → [jamescantco.de](https://jamescantco.de/?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront)
+
+This repository is part of the free **MIT Open-Source** foundation behind **James Can't Code**. Want the full standalone, self-tested production templates used to ship **6 live apps + 2 launching on [Nunlimited.com](https://www.nunlimited.com/apps?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront)** with zero hand-written code?
+
+| Stage | Packaged `jcc-*` Agent Kit | Price (GBP Base) | Inspect |
+| :--- | :--- | :--- | :--- |
+| **01 · Build Mobile** | **JCC Universal App Foundry Kit (v2)** - Swift 6 `JCCMotion`, StoreKit 2, 15 compliance & 3-store scripts | £39 *(£29 Follower Rate)* | [jamescantco.de/kits/jcc-app-foundry](https://jamescantco.de/kits/jcc-app-foundry?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront) |
+| **02 · Build Desktop** | **JCC Mac App Foundry Kit** - `JCCMacAppShell` Swift 6 starter, HIG auditor & notarised `.dmg` script | £39 *(£29 Follower Rate)* | [jamescantco.de/kits/jcc-mac-app-foundry](https://jamescantco.de/kits/jcc-mac-app-foundry?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront) |
+| **03 · Launch & ASO** | **JCC App Launch & ASO Growth Kit** - 50-locale ASO validator, SEO/IndexNow & ASC review sentinel | £39 *(£29 Follower Rate)* | [jamescantco.de/kits/jcc-app-launch-aso](https://jamescantco.de/kits/jcc-app-launch-aso?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront) |
+| **04 · Distribute Social** | **JCC Social Foundry Agent Kit** - Brand-agnostic 6-stage social OS, Hook Scorer & hard USD spend caps | £39 *(£29 Follower Rate)* | [jamescantco.de/kits/jcc-social-foundry](https://jamescantco.de/kits/jcc-social-foundry?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront) |
+| **05 · Operate & Decide** | **JCC Founder Ops & Advisory Kit** - Demo Mode Next.js 15 cockpit, multi-currency maths & customisable 8-seat advisory skills | £39 *(£29 Follower Rate)* | [jamescantco.de/kits/jcc-founder-ops](https://jamescantco.de/kits/jcc-founder-ops?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront) |
+| **06 · Pitch & Raise** | **JCC Founder Pitch Deck Architect** - Zero-bullet Python `.pptx` compiler, 17 vector layouts & WCAG AA gates | £39 *(£29 Follower Rate)* | [jamescantco.de/kits/jcc-pitch-deck-architect](https://jamescantco.de/kits/jcc-pitch-deck-architect?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront) |
+
+- **Flagship Offer - [Full-Stack Vibecoder Bundle](https://jamescantco.de/?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront#bundle):** All 6 standalone `jcc-*` Agent Kits (63 compiled Swift 6 source files · 28/28 automated self-tests) + all 3 unbranded Visual Studio Packs (£248 combined value) - **£99 Tier 1 (First 100)** → **£149 Tier 2 (Next 100)** → **£199 Standard**.
+- **Free 7-Chapter Field Manual:** Read [**The Non-Coder's Production Handbook**](https://jamescantco.de/handbook?utm_source=github&utm_medium=readme&utm_campaign=jcc_storefront) free on-site - 1.13B+ tokens distilled into rules, architecture, and verification gates.
+- **Compatible With:** Claude Code · Cursor · Antigravity · Codex · Commercial Single-Founder Licence (Unlimited End Projects) on paid kits; MIT Licence on our 3 public GitHub repos.
+<!-- JCC_STOREFRONT_BANNER:END -->
